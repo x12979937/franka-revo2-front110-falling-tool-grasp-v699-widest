@@ -1,0 +1,5 @@
+case	angle	status	success	maxhold	strictframes	real	min_tip	min_palm	min_body
+soft_z024	92.808	0	True	17	17	17	0.064	0.083	0.158
+soft_z026	92.808	0	False	7	9	15	0.064	0.083	0.136
+soft_z028	92.808	0	False	15	15	17	0.063	0.082	0.081
+soft_z026_above0	92.808	0	False	7	9	15	0.064	0.083	0.136

@@ -1,0 +1,5 @@
+case	angle	status	success	maxhold	strictframes	real	two_stage	stop	min_tip	min_palm	min_body
+tip085	137.291	0	True	17	17	17	48	center	0.031	0.024	0.158
+tip085	139.011	0	False	3	3	8	48	tip	0.032	0.045	0.141
+tip085	143.378	0	True	16	16	17	48	center	0.036	0.034	0.153
+tip085	145	0	True	16	16	17	48	center	0.03	0.034	0.145

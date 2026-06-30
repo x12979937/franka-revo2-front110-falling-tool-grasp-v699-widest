@@ -1,0 +1,11 @@
+case	route	angle	status	success	maxhold	strictframes	real	two_stage	stop	min_tip	min_palm	min_body
+a35	v593_default	35	0	False	0	0	3			0.282	0.287	0.109
+a67p299	v593_default	67.299	0	True	17	17	17			0.033	0.021	0.155
+a77p003	v593_default	77.003	0	True	17	17	20			0.02	0.015	0.124
+a92p808	v593_p92_soft_z024	92.808	0	True	17	17	17			0.064	0.083	0.158
+a107p303	v593_default	107.303	0	True	17	17	18			0.034	0.038	0.124
+a127p333	v593_default	127.333	0	False	3	5	8			0.036	0.038	0.141
+a137p291	v593_default	137.291	0	False	3	6	7			0.049	0.068	0.178
+a139p011	v593_default	139.011	0	False	5	5	9			0.03	0.035	0.143
+a143p378	v604_tip085	143.378	0	True	16	16	17	48	center	0.036	0.034	0.153
+a145	v604_tip085	145	0	True	16	16	17	48	center	0.03	0.034	0.145
